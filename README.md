@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-# Hi there 👋, I'm David Scott
+# Hi there 👋, I'm David
 
 ### Software Engineer | Full-Stack Developer | Problem Solver
 
@@ -89,7 +89,9 @@ IoT-powered monitoring and automation systems designed to improve agricultural p
 
 ## 📈 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=David-odhiambo254&show_icons=true&hide_border=true)
+<!-- ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=David-odhiambo254&show_icons=true&hide_border=true) -->
+
+![GitHub Streak](https://streak-stats.demolab.com?user=David-odhiambo254)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=David-odhiambo254&layout=compact&hide_border=true)
 
